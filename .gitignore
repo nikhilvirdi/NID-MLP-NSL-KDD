@@ -1,1 +1,22 @@
-*.pth
+# Track only the distributable pipeline, documentation, and primary model bundle.
+/*
+!/.gitignore
+!/README.md
+!/RESEARCH.md
+!/requirements.txt
+!/preprocessing.py
+!/model.py
+!/train.py
+!/evaluation.py
+
+!/artifacts/
+/artifacts/*
+!/artifacts/model.pth
+!/artifacts/scaler.pkl
+!/artifacts/onehot_columns.json
+!/artifacts/label_map.json
+
+!/notebooks/
+/notebooks/*
+!/notebooks/network_intrusion_detection_mlp_initial.ipynb
+!/notebooks/network_intrusion_detection_mlp_enhanced.ipynb

@@ -2,5 +2,9 @@ torch==2.11.0
 pandas==2.2.2
 numpy==2.0.2
 scikit-learn==1.6.1
-matplotlib
-seaborn
+scipy==1.18.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.11.2
+ipython==9.19.1
+ipykernel==7.4.0
